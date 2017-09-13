@@ -1,7 +1,7 @@
-GEMS Recreation Committee - GRC
-===============================
+Belethor's General Mods
+=======================
 
-[-link to website-](https://github.com/skwerlman/grc-temp-repo/)
+[-link to website-](https://github.com/Belethors-General-Mods)
 
 Extract mod data:
 ```sh
@@ -29,13 +29,26 @@ Current Roadmap
 			- [ ] steam
 			- [ ] bethesda
 	- [ ] Tags [taglist](src/taglist.xml)
-		- [ ] add / delete / sort
-			- [ ] extend list, if needed
-		- [ ] edit
-			- [ ] pair \[GRC\] tags with
+		- [ ] Tag-editor
+			- [ ] list tags
+			- [ ] add
+				- [ ] auto-sort
+			- [ ] delete
+			- [ ] sort
+			- [ ] edit
+				- [ ] print details
+				- [ ] id
+				- [ ] name
+				- [ ] gems
 				- [ ] nexus
 				- [ ] steam
 				- [ ] bethesda
+			- [ ] list unused IDs
+			- [ ] extend list, if needed
+		- [ ] pair \[GRC\] tags with
+			- [ ] nexus
+			- [ ] steam
+			- [ ] bethesda
 - [ ] **Website** via GitHub
 	- [ ] Front end
 		- [ ] basic list display
@@ -47,9 +60,3 @@ Current Roadmap
 	- [x] Set up a proper GH org
 		- [x] Decide on a name
 	- [ ] Separate work into repos
-
-
-
-Cat:
-
-![1cat](https://i.imgur.com/lVlPvCB.gif "A cat")
