@@ -48,3 +48,4 @@ Roadmap
 	- [x] Set up a proper GH org
 		- [x] Decide on a name
 	- [ ] Separate work into repos
+	- [ ] Get a logo
