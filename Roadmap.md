@@ -18,10 +18,10 @@ Roadmap
 			- [ ] bethesda
 	- [ ] Tags [taglist](src/taglist.xml)
 		- [ ] Tag-editor
-			- [ ] list tags
+			- [x] list tags
 			- [ ] add
 				- [ ] auto-sort
-			- [ ] delete
+			- [x] delete
 			- [ ] sort
 			- [ ] edit
 				- [ ] print details
@@ -47,5 +47,6 @@ Roadmap
 - [ ] **Misc**
 	- [x] Set up a proper GH org
 		- [x] Decide on a name
-	- [ ] Separate work into repos
+	- [x] Separate work into repos
 	- [ ] Get a logo
+	- [ ] Get a mascot
