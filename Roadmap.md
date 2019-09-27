@@ -33,10 +33,10 @@ Roadmap
 				- [ ] bethesda
 			- [ ] list unused IDs
 			- [ ] extend list, if needed
-		- [ ] pair \[GRC\] tags with
-			- [ ] nexus
+		- [x] pair \[BGM\] tags with
+			- [x] nexus
 			- [ ] steam
-			- [ ] bethesda
+			- [x] bethesda
 - [ ] **Website** via GitHub
 	- [ ] Front end
 		- [ ] basic list display
@@ -48,5 +48,5 @@ Roadmap
 	- [x] Set up a proper GH org
 		- [x] Decide on a name
 	- [x] Separate work into repos
-	- [ ] Get a logo
+	- [x] Get a logo
 	- [ ] Get a mascot
